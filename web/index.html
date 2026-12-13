@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fearless Draft Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark">FDL</span><div><b>Fearless Draft Lab</b><small>LoL scouting &amp; Fearless draft prep</small></div></div>
+  <nav>
+    <button data-view="scout" class="on">Scout</button>
+    <button data-view="draft">Draft Room</button>
+    <button data-view="model">Method &amp; Data</button>
+  </nav>
+  <div class="controls">
+    <label>Us <select id="us"></select></label>
+    <label>Opponent <select id="them"></select></label>
+    <label>Window <select id="last">
+      <option value="20">Last 20 games</option>
+      <option value="40" selected>Last 40 games</option>
+      <option value="80">Last 80 games</option>
+      <option value="0">All games</option>
+    </select></label>
+    <button id="selfscout" class="ghost" title="Run the opponent report on our own team">Self-scout</button>
+    <button id="print" class="ghost" title="Print a one-page prep sheet">Prep sheet</button>
+  </div>
+</header>
+
+<main>
+  <section id="view-scout" class="view on"></section>
+  <section id="view-draft" class="view"></section>
+  <section id="view-model" class="view"></section>
+</main>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
